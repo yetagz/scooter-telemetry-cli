@@ -1,0 +1,5 @@
+scooter-telemetry-cli/
+├── README.md
+├── LICENSE
+├── requirements.txt
+└── telemetry_cli.py
